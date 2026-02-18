@@ -1,0 +1,29 @@
+{
+  "name": "sakila-sync",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cli": "ts-node src/cli.ts",
+    "test": "ts-node tests/test_commands.ts"
+  },
+  "ts-node": {
+    "transpileOnly": true
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "better-sqlite3": "^9.6.0",
+    "commander": "^13.1.0",
+    "mysql2": "^3.17.2",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.20"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
